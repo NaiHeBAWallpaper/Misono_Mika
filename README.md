@@ -1,3 +1,5 @@
+![Misono Mika wallpaper preview](assets/loading.jpg)
+
 # Misono Mika
 
 A Blue Archive web wallpaper for Wallpaper Engine.
